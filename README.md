@@ -4,7 +4,8 @@ Default preset for the TradeJS TypeScript framework.
 
 - Homepage: https://tradejs.dev
 - Documentation: https://docs.tradejs.dev
-- Quickstart: https://docs.tradejs.dev/getting-started/quickstart
+- [Install TradeJS](https://docs.tradejs.dev/getting-started/installation)
+- [Strategy catalog](https://docs.tradejs.dev/strategies/reference)
 
 ## License
 

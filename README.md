@@ -1,11 +1,14 @@
 # @tradejs/base
 
-Default preset for the TradeJS TypeScript framework.
+TradeJS Base is the starting configuration for a standard TradeJS project.
+It registers the default strategies, exchange adapters, and chart indicators.
+
+[See the TradeJS Base preset in the Marketplace](https://tradejs.dev/marketplace/base).
 
 - Homepage: https://tradejs.dev
 - Documentation: https://docs.tradejs.dev
 - [Install TradeJS](https://docs.tradejs.dev/getting-started/installation)
-- [Strategy catalog](https://docs.tradejs.dev/strategies/reference)
+- [Browse strategies, adapters, and plugins](https://tradejs.dev/marketplace)
 
 ## License
 
@@ -17,17 +20,17 @@ Earlier releases remain MIT-licensed. See the
 
 ## What It Provides
 
-`basePreset` installs and wires the public TradeJS packages:
+Pass `basePreset` to `defineConfig` to register the default strategy
+packages, [chart indicators](https://tradejs.dev/marketplace/indicators),
+and [exchange adapters](https://tradejs.dev/marketplace#adapters). The
+[opposite positions plugin](https://tradejs.dev/marketplace/opposite-positions)
+is registered by the preset. It runs for strategies that enable
+`CLOSE_OPPOSITE_POSITIONS`.
 
-- the 23 strategy packages selected for the default preset
-- `@tradejs/indicators`
-- `@tradejs/connectors`
-
-`TrendLine` and `ReverseTrendLine` are intentionally delivered together by
-`@tradejs/strategy-trend-line`; all other strategy packages map one-to-one to
-their repositories.
-
-Use it as the starting point for external projects, then append your own plugin packages.
+The Marketplace marks included components with a **base** tag.
+[TrendLine](https://tradejs.dev/marketplace/trendline) and
+[ReverseTrendLine](https://tradejs.dev/marketplace/reverse-trendline)
+are both provided by `@tradejs/strategy-trend-line`.
 
 ## Install
 
